@@ -1,0 +1,11 @@
+4480414fca76ac17c71efd165db6f37b *DESCRIPTION
+508acd8b2e455cb9b66c04a6bd8f6657 *LICENSE
+c322aaf2e5de4e1a25e1354fad0f84de *NAMESPACE
+28f6628703f4c54d6a93a899c9f05a5a *NEWS.md
+1ccd567f0d974f77ad20f372f396f7a3 *R/fletcher.R
+6b797c1e95d26105c227e948c22529c3 *README.md
+63c13ffaf3b0782a40da24450c1b8b06 *inst/tinytest/test_fletcher.R
+b0a4e644997deefa318738c4d074367d *man/fletcher.Rd
+dc37f87b41dd77784eb0a16bf3196ef1 *src/fletcher.c
+593264109922bcf1740766daffe8e755 *src/init.c
+8a9375ed8e080d039e16d903c25735de *tests/tinytest.R
